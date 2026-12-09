@@ -1,4 +1,4 @@
-# 🌱 Krishi Mitra — AI Agricultural Scheme Assistant
+# Krishi Mitra — AI Agricultural Scheme Assistant
 
 An AI-powered chatbot that helps Indian farmers discover, understand, and apply for government agricultural schemes. Powered by **Google Gemini** via Google AI Studio.
 
